@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MunBox — iPhone Backup & Transfer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f5f5f7; color: #1d1d1f; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #F0547A, #6B35D9);
+      color: white;
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+    .hero img {
+      width: 120px; height: 120px;
+      border-radius: 28px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+      margin-bottom: 24px;
+    }
+    .hero h1 { font-size: 48px; font-weight: 800; letter-spacing: -1px; }
+    .hero p  { font-size: 20px; margin-top: 12px; opacity: 0.9; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .badge {
+      display: inline-block;
+      margin-top: 32px;
+    }
+    .badge img { height: 52px; }
+
+    /* Features */
+    .features {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    .card .icon { font-size: 36px; margin-bottom: 14px; }
+    .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .card p  { font-size: 15px; color: #555; line-height: 1.6; }
+
+    /* How it works */
+    .how {
+      background: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .how h2 { font-size: 32px; font-weight: 800; margin-bottom: 40px; }
+    .steps {
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      text-align: left;
+    }
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .step-num {
+      width: 36px; height: 36px; flex-shrink: 0;
+      background: linear-gradient(135deg, #F0547A, #6B35D9);
+      color: white;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 15px;
+    }
+    .step-text h4 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+    .step-text p  { font-size: 14px; color: #555; line-height: 1.5; }
+
+    /* Privacy link */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+      color: #888;
+    }
+    footer a { color: #6B35D9; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <img src="icon.png" alt="MunBox Icon">
+    <h1>MunBox</h1>
+    <p>Back up your iPhone photos, videos, contacts & calendar — no cloud required.</p>
+    <a class="badge" href="https://apps.apple.com/app/munbox" target="_blank">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+    </a>
+  </div>
+
+  <div class="features">
+    <div class="card">
+      <div class="icon">📶</div>
+      <h3>WiFi Transfer</h3>
+      <p>Open a browser on your PC or Mac, type the address shown in MunBox, and download everything — no cable, no app needed on the computer side.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔌</div>
+      <h3>Cable Transfer</h3>
+      <p>Connect via USB and access your backup folder directly in Finder (Mac) or iTunes (Windows). Simple drag and drop.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🗜</div>
+      <h3>ZIP Download</h3>
+      <p>Pack your entire backup into a single ZIP archive, organized in subfolders. Supports archives larger than 4 GB.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔒</div>
+      <h3>100% Private</h3>
+      <p>Your data never leaves your local network. No cloud, no servers, no accounts. What's yours stays yours.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📷</div>
+      <h3>Everything Backed Up</h3>
+      <p>Photos, videos, calendar events and contacts — all in one go, in original quality.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>8 Languages</h3>
+      <p>Available in English, Turkish, French, German, Portuguese, Italian, Arabic and Chinese.</p>
+    </div>
+  </div>
+
+  <div class="how">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text">
+          <h4>Select what to back up</h4>
+          <p>Choose photos, videos, calendar, contacts — or all of them.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text">
+          <h4>Choose WiFi or Cable</h4>
+          <p>Transfer wirelessly over your local network, or plug in a USB cable.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text">
+          <h4>Tap Prepare Package</h4>
+          <p>MunBox collects and organizes your files in seconds.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-text">
+          <h4>Download to your computer</h4>
+          <p>Open the address in your browser, select files and download — or grab the full ZIP.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 MunBox · <a href="/privacy.html">Privacy Policy</a></p>
+  </footer>
+
+</body>
+</html>
